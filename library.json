@@ -82,5 +82,85 @@
     "vib_64_vib_rel_g3": "vib/Hohner-Super64_Vib_rel_G3.wav",
     "vib_64_vib_rel_g4": "vib/Hohner-Super64_Vib_rel_G4.wav",
     "vib_64_vib_rel_g5": "vib/Hohner-Super64_Vib_rel_G5.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "C2",
+      "sample": "accented_64_accented_c2",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E2",
+      "sample": "accented_64_accented_e2",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "accented_64_accented_g2",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "accented_64_accented_c3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E3",
+      "sample": "accented_64_accented_e3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "accented_64_accented_g3",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C4",
+      "sample": "accented_64_accented_c4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E4",
+      "sample": "accented_64_accented_e4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G4",
+      "sample": "accented_64_accented_g4",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C5",
+      "sample": "accented_64_accented_c5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "E5",
+      "sample": "accented_64_accented_e5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "G5",
+      "sample": "accented_64_accented_g5",
+      "loVel": 0,
+      "hiVel": 127
+    },
+    {
+      "note": "C6",
+      "sample": "accented_64_accented_c6",
+      "loVel": 0,
+      "hiVel": 127
+    }
+  ]
 }
